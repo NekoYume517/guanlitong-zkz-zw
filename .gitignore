@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+plugin/build/
+dist/
+local.properties
+*.iml
+.idea/
+.DS_Store

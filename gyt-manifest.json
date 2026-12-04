@@ -1,0 +1,32 @@
+{
+  "id": "zkz-zw",
+  "name": "打印助手",
+  "icon": "extension",
+  "version": 2,
+  "apiVersion": 1,
+  "composeVersion": "2026.11.01",
+  "entryClass": "com.sdmu.zkz.ZkzZwPluginModule",
+  "hostVersion": [
+    "1-2",
+    "regex:^1\\.[0-9.]+$"
+  ],
+  "sha256": "REPLACED_BY_BUILD_SCRIPT",
+  "pages": [
+    {
+      "id": "main",
+      "title": "打印防加价",
+      "type": "native"
+    }
+  ],
+  "entries": [
+    {
+      "id": "zkz.main",
+      "page": "main",
+      "title": "打印防加价",
+      "subtitle": "全文字符打断 · 零宽处理",
+      "service": "zkz-zw",
+      "icon": "extension",
+      "quick": false
+    }
+  ]
+}
