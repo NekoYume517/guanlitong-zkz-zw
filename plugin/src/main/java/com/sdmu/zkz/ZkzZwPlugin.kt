@@ -60,7 +60,7 @@ class ZkzZwPluginModule : PluginModule {
     override fun manifest(): PluginManifest = PluginManifest(
         id = PLUGIN_ID,
         name = "打印助手",
-        version = 2,
+        version = 3,
         apiVersion = com.sdmu.guanlitong.plugin.PLUGIN_API_VERSION,
         composeVersion = "2026.11.01",
         hostVersionConstraints = listOf("1-2"),
@@ -200,8 +200,21 @@ private fun ZkzZwPage(ctx: PluginPageContext) {
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Text(
-            "选一份 PDF，在文字层每个字符之间插入零宽字符。页面显示不变，" +
-                "但复制或识别出的文字不再连续，「准考证」等关键词也就匹配不到，避免被打印店按关键词加价。",
+            "用途",
+            style = MaterialTheme.typography.titleSmall,
+            fontWeight = FontWeight.SemiBold,
+        )
+        Text(
+            "学校打印店的系统会把识别成「准考证」的文档按更高价格计费。" +
+                "这里在 PDF 文字层里插入零宽字符，让打印系统提取不到「准考证」等关键词，" +
+                "准考证就能按普通文档的价格打印，页面和打印结果都不变。",
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+
+        Text(
+            "选一份 PDF，会在文字层每个字符之间插入零宽字符；复制或识别出的文字不再连续，" +
+                "「准考证」等关键词也就匹配不到。",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

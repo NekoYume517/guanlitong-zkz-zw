@@ -2,7 +2,7 @@
   "id": "zkz-zw",
   "name": "打印助手",
   "icon": "extension",
-  "version": 2,
+  "version": 3,
   "apiVersion": 1,
   "composeVersion": "2026.11.01",
   "entryClass": "com.sdmu.zkz.ZkzZwPluginModule",
