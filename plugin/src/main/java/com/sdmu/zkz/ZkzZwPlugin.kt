@@ -60,7 +60,7 @@ class ZkzZwPluginModule : PluginModule {
     override fun manifest(): PluginManifest = PluginManifest(
         id = PLUGIN_ID,
         name = "打印助手",
-        version = 3,
+        version = 4,
         apiVersion = com.sdmu.guanlitong.plugin.PLUGIN_API_VERSION,
         composeVersion = "2026.11.01",
         hostVersionConstraints = listOf("1-2"),
@@ -74,12 +74,11 @@ class ZkzZwPluginModule : PluginModule {
                 title = "打印防加价",
                 subtitle = "全文字符打断 · 零宽处理",
                 serviceId = PLUGIN_ID,
-                // 宿主图标白名单里没有打印图标，用通用扩展图标；不需要改宿主代码。
-                icon = "extension",
+                icon = "picture_as_pdf",
                 quick = false,
             ),
         ),
-    )
+    ).also { it.icon = "print" }
 
     override fun pages(): List<PluginPage> = listOf(
         PluginPage("main", "打印防加价", content = { ctx -> ZkzZwPage(ctx) }),

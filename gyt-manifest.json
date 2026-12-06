@@ -1,8 +1,8 @@
 {
   "id": "zkz-zw",
   "name": "打印助手",
-  "icon": "extension",
-  "version": 3,
+  "icon": "print",
+  "version": 4,
   "apiVersion": 1,
   "composeVersion": "2026.11.01",
   "entryClass": "com.sdmu.zkz.ZkzZwPluginModule",
@@ -25,7 +25,7 @@
       "title": "打印防加价",
       "subtitle": "全文字符打断 · 零宽处理",
       "service": "zkz-zw",
-      "icon": "extension",
+      "icon": "picture_as_pdf",
       "quick": false
     }
   ]
